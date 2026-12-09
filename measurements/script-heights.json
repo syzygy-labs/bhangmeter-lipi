@@ -1,0 +1,495 @@
+{
+ "_Latin": {
+  "font": "Noto Sans Regular (refs)",
+  "upm": 1000,
+  "cap_H_ymax": 714,
+  "x_ymax": 536,
+  "asc_h_ymax": 760,
+  "capHeight_field": 714,
+  "xHeight_field": 536
+ },
+ "_Devanagari": {
+  "font": "Noto Sans Devanagari Regular (refs)",
+  "upm": 1000,
+  "headline_band": [
+   551,
+   622
+  ],
+  "letters": {
+   "0x915": {
+    "glyph": "uni0915",
+    "ymax": 622,
+    "ymin": 0
+   },
+   "0x924": {
+    "glyph": "uni0924",
+    "ymax": 622,
+    "ymin": -14
+   },
+   "0x928": {
+    "glyph": "uni0928",
+    "ymax": 622,
+    "ymin": 0
+   },
+   "0x92a": {
+    "glyph": "uni092A",
+    "ymax": 622,
+    "ymin": 0
+   },
+   "0x92e": {
+    "glyph": "uni092E",
+    "ymax": 622,
+    "ymin": 0
+   },
+   "0x92f": {
+    "glyph": "uni092F",
+    "ymax": 622,
+    "ymin": 0
+   },
+   "0x930": {
+    "glyph": "uni0930",
+    "ymax": 622,
+    "ymin": -12
+   },
+   "0x932": {
+    "glyph": "uni0932",
+    "ymax": 622,
+    "ymin": -14
+   },
+   "0x935": {
+    "glyph": "uni0935",
+    "ymax": 622,
+    "ymin": 0
+   },
+   "0x938": {
+    "glyph": "uni0938",
+    "ymax": 622,
+    "ymin": -14
+   }
+  }
+ },
+ "Tamil": {
+  "script": "Tamil",
+  "font": "NotoSansTamil-Regular.ttf",
+  "upm": 1000,
+  "median_raw": 554.0,
+  "min_raw": 554,
+  "max_raw": 600,
+  "median_1000": 554,
+  "min_1000": 554,
+  "max_1000": 600,
+  "per_letter": {
+   "0xb95": {
+    "glyph": "katamil",
+    "ymax": 554
+   },
+   "0xba4": {
+    "glyph": "tatamil",
+    "ymax": 554
+   },
+   "0xba8": {
+    "glyph": "natamil",
+    "ymax": 554
+   },
+   "0xbaa": {
+    "glyph": "patamil",
+    "ymax": 554
+   },
+   "0xbae": {
+    "glyph": "matamil",
+    "ymax": 566
+   },
+   "0xbaf": {
+    "glyph": "yatamil",
+    "ymax": 554
+   },
+   "0xbb0": {
+    "glyph": "ratamil",
+    "ymax": 554
+   },
+   "0xbb2": {
+    "glyph": "latamil",
+    "ymax": 600
+   },
+   "0xbb5": {
+    "glyph": "vatamil",
+    "ymax": 566
+   },
+   "0xb9a": {
+    "glyph": "catamil",
+    "ymax": 554
+   }
+  }
+ },
+ "Telugu": {
+  "script": "Telugu",
+  "font": "NotoSansTelugu-Regular.ttf",
+  "upm": 1000,
+  "median_raw": 725.0,
+  "min_raw": 500,
+  "max_raw": 725,
+  "median_1000": 725,
+  "min_1000": 500,
+  "max_1000": 725,
+  "per_letter": {
+   "0xc15": {
+    "glyph": "katelu",
+    "ymax": 725
+   },
+   "0xc24": {
+    "glyph": "tatelu",
+    "ymax": 725
+   },
+   "0xc28": {
+    "glyph": "natelu",
+    "ymax": 725
+   },
+   "0xc2a": {
+    "glyph": "patelu",
+    "ymax": 725
+   },
+   "0xc2e": {
+    "glyph": "matelu",
+    "ymax": 725
+   },
+   "0xc2f": {
+    "glyph": "yatelu",
+    "ymax": 725
+   },
+   "0xc30": {
+    "glyph": "ratelu",
+    "ymax": 725
+   },
+   "0xc32": {
+    "glyph": "latelu",
+    "ymax": 500
+   },
+   "0xc35": {
+    "glyph": "vatelu",
+    "ymax": 725
+   },
+   "0xc38": {
+    "glyph": "satelu",
+    "ymax": 725
+   }
+  }
+ },
+ "Kannada": {
+  "script": "Kannada",
+  "font": "NotoSansKannada-Regular.ttf",
+  "upm": 1000,
+  "median_raw": 790.0,
+  "min_raw": 565,
+  "max_raw": 790,
+  "median_1000": 790,
+  "min_1000": 565,
+  "max_1000": 790,
+  "per_letter": {
+   "0xc95": {
+    "glyph": "kaknda",
+    "ymax": 790
+   },
+   "0xca4": {
+    "glyph": "taknda",
+    "ymax": 790
+   },
+   "0xca8": {
+    "glyph": "naknda",
+    "ymax": 790
+   },
+   "0xcaa": {
+    "glyph": "paknda",
+    "ymax": 790
+   },
+   "0xcae": {
+    "glyph": "maknda",
+    "ymax": 790
+   },
+   "0xcaf": {
+    "glyph": "yaknda",
+    "ymax": 790
+   },
+   "0xcb0": {
+    "glyph": "raknda",
+    "ymax": 790
+   },
+   "0xcb2": {
+    "glyph": "laknda",
+    "ymax": 565
+   },
+   "0xcb5": {
+    "glyph": "vaknda",
+    "ymax": 790
+   },
+   "0xcb8": {
+    "glyph": "saknda",
+    "ymax": 790
+   }
+  }
+ },
+ "Malayalam": {
+  "script": "Malayalam",
+  "font": "NotoSansMalayalam-Regular.ttf",
+  "upm": 1000,
+  "median_raw": 566.0,
+  "min_raw": 554,
+  "max_raw": 566,
+  "median_1000": 566,
+  "min_1000": 554,
+  "max_1000": 566,
+  "per_letter": {
+   "0xd15": {
+    "glyph": "kamlym",
+    "ymax": 566
+   },
+   "0xd24": {
+    "glyph": "tamlym",
+    "ymax": 566
+   },
+   "0xd28": {
+    "glyph": "namlym",
+    "ymax": 566
+   },
+   "0xd2a": {
+    "glyph": "pamlym",
+    "ymax": 554
+   },
+   "0xd2e": {
+    "glyph": "mamlym",
+    "ymax": 566
+   },
+   "0xd2f": {
+    "glyph": "yamlym",
+    "ymax": 566
+   },
+   "0xd30": {
+    "glyph": "ramlym",
+    "ymax": 566
+   },
+   "0xd32": {
+    "glyph": "lamlym",
+    "ymax": 566
+   },
+   "0xd35": {
+    "glyph": "vamlym",
+    "ymax": 566
+   },
+   "0xd38": {
+    "glyph": "samlym",
+    "ymax": 566
+   }
+  }
+ },
+ "Gujarati": {
+  "script": "Gujarati",
+  "font": "NotoSansGujarati-Regular.ttf",
+  "upm": 1000,
+  "median_raw": 603.0,
+  "min_raw": 603,
+  "max_raw": 603,
+  "median_1000": 603,
+  "min_1000": 603,
+  "max_1000": 603,
+  "per_letter": {
+   "0xa95": {
+    "glyph": "kagujr",
+    "ymax": 603
+   },
+   "0xaa4": {
+    "glyph": "tagujr",
+    "ymax": 603
+   },
+   "0xaa8": {
+    "glyph": "nagujr",
+    "ymax": 603
+   },
+   "0xaaa": {
+    "glyph": "pagujr",
+    "ymax": 603
+   },
+   "0xaae": {
+    "glyph": "magujr",
+    "ymax": 603
+   },
+   "0xaaf": {
+    "glyph": "yagujr",
+    "ymax": 603
+   },
+   "0xab0": {
+    "glyph": "ragujr",
+    "ymax": 603
+   },
+   "0xab2": {
+    "glyph": "lagujr",
+    "ymax": 603
+   },
+   "0xab5": {
+    "glyph": "vagujr",
+    "ymax": 603
+   },
+   "0xab8": {
+    "glyph": "sagujr",
+    "ymax": 603
+   }
+  }
+ },
+ "Oriya": {
+  "script": "Oriya",
+  "font": "NotoSansOriya-Regular.ttf",
+  "upm": 1000,
+  "median_raw": 666.0,
+  "min_raw": 666,
+  "max_raw": 666,
+  "median_1000": 666,
+  "min_1000": 666,
+  "max_1000": 666,
+  "per_letter": {
+   "0xb15": {
+    "glyph": "uni0B15",
+    "ymax": 666
+   },
+   "0xb24": {
+    "glyph": "uni0B24",
+    "ymax": 666
+   },
+   "0xb28": {
+    "glyph": "uni0B28",
+    "ymax": 666
+   },
+   "0xb2a": {
+    "glyph": "uni0B2A",
+    "ymax": 666
+   },
+   "0xb2e": {
+    "glyph": "uni0B2E",
+    "ymax": 666
+   },
+   "0xb2f": {
+    "glyph": "uni0B2F",
+    "ymax": 666
+   },
+   "0xb30": {
+    "glyph": "uni0B30",
+    "ymax": 666
+   },
+   "0xb32": {
+    "glyph": "uni0B32",
+    "ymax": 666
+   },
+   "0xb2c": {
+    "glyph": "uni0B2C",
+    "ymax": 666
+   },
+   "0xb38": {
+    "glyph": "uni0B38",
+    "ymax": 666
+   }
+  }
+ },
+ "Bengali": {
+  "script": "Bengali",
+  "font": "NotoSansBengali-Regular.ttf",
+  "upm": 1000,
+  "median_raw": 622.0,
+  "min_raw": 622,
+  "max_raw": 688,
+  "median_1000": 622,
+  "min_1000": 622,
+  "max_1000": 688,
+  "per_letter": {
+   "0x995": {
+    "glyph": "uni0995",
+    "ymax": 622
+   },
+   "0x9a4": {
+    "glyph": "uni09A4",
+    "ymax": 622
+   },
+   "0x9a8": {
+    "glyph": "uni09A8",
+    "ymax": 622
+   },
+   "0x9aa": {
+    "glyph": "uni09AA",
+    "ymax": 688
+   },
+   "0x9ae": {
+    "glyph": "uni09AE",
+    "ymax": 622
+   },
+   "0x9af": {
+    "glyph": "uni09AF",
+    "ymax": 622
+   },
+   "0x9b0": {
+    "glyph": "uni09B0",
+    "ymax": 622
+   },
+   "0x9b2": {
+    "glyph": "uni09B2",
+    "ymax": 622
+   },
+   "0x9ac": {
+    "glyph": "uni09AC",
+    "ymax": 622
+   },
+   "0x9b8": {
+    "glyph": "uni09B8",
+    "ymax": 622
+   }
+  }
+ },
+ "Gurmukhi": {
+  "script": "Gurmukhi",
+  "font": "NotoSansGurmukhi-Regular.ttf",
+  "upm": 1000,
+  "median_raw": 622.0,
+  "min_raw": 622,
+  "max_raw": 622,
+  "median_1000": 622,
+  "min_1000": 622,
+  "max_1000": 622,
+  "per_letter": {
+   "0xa15": {
+    "glyph": "kaguru",
+    "ymax": 622
+   },
+   "0xa24": {
+    "glyph": "taguru",
+    "ymax": 622
+   },
+   "0xa28": {
+    "glyph": "naguru",
+    "ymax": 622
+   },
+   "0xa2a": {
+    "glyph": "paguru",
+    "ymax": 622
+   },
+   "0xa2e": {
+    "glyph": "maguru",
+    "ymax": 622
+   },
+   "0xa2f": {
+    "glyph": "yaguru",
+    "ymax": 622
+   },
+   "0xa30": {
+    "glyph": "raguru",
+    "ymax": 622
+   },
+   "0xa32": {
+    "glyph": "laguru",
+    "ymax": 622
+   },
+   "0xa35": {
+    "glyph": "vaguru",
+    "ymax": 622
+   },
+   "0xa38": {
+    "glyph": "saguru",
+    "ymax": 622
+   }
+  }
+ }
+}
