@@ -1,0 +1,81 @@
+{
+ "band": [
+  515,
+  577
+ ],
+ "ij_dot_air": 32,
+ "ij_mode": "online",
+ "ij_stem_gap": 49,
+ "latin_src": "/home/hatch/workspace/bhangmeter-font/mukta-proof/Mukta-Regular.ttf",
+ "notes": {
+  "linked": "Bhangmeter G Linked 0.0-experimental: Bhangmeter G Quarter plus one perpendicular connector (16 units, the line's own thickness) from the topline down to the highest point of every Latin letter whose body stays below the line — rightmost point on ties; i/j take no connector — their dots land on the line itself, which is the connection, as in the Mukta Devanagari Linked build. Derived from Mukta Mahee and Mukta (Copyright Ek Type) under the SIL Open Font License 1.1. Experimental.",
+  "quarter": "Bhangmeter G Quarter 0.0-experimental: Mukta Mahee headline thinned to a quarter (62 -> 16 units; band 515-577 -> 515-531, bottom edge fixed at 515 where the stems connect), the same 16-unit line added across the Latin letters (Mukta; digits carry no bar), and the Latin i/j given the Mukta-line on-the-line dot treatment (dot centred on the thinned line at y 469-578, stem top 420, a 49-unit stem-to-dot gap). Derived from Mukta Mahee and Mukta (Copyright Ek Type) under the SIL Open Font License 1.1. Experimental.",
+  "stock": "Bhangmeter G Stock 0.0-experimental: stock pairing — Mukta Mahee (Ek Type) untouched + Latin glyphs from Mukta (Ek Type) merged glyph-by-glyph into one file; no headline bar added. Derived from Mukta Mahee and Mukta (Copyright Ek Type) under the SIL Open Font License 1.1. Experimental.",
+  "unlined": "Bhangmeter G Unlined 0.0-experimental: Mukta Mahee with the headline band y 515-577 deliberately removed glyph by glyph; Latin (Mukta, merged) untouched. Derived from Mukta Mahee and Mukta (Copyright Ek Type) under the SIL Open Font License 1.1. Experimental."
+ },
+ "prefix": "G",
+ "quarter_thickness": 16,
+ "script_block": [
+  2560,
+  2687
+ ],
+ "script_digit_cps": [
+  2662,
+  2663,
+  2664,
+  2665,
+  2666,
+  2667,
+  2668,
+  2669,
+  2670,
+  2671
+ ],
+ "script_name": "Gurmukhi",
+ "script_src": "/home/hatch/workspace/bhangmeter-font/gurmukhi-variants/refs/MuktaMahee-Regular.ttf",
+ "shaping_strings": [
+  "ਪੰਜਾਬੀ",
+  "ਅੰਮ੍ਰਿਤਸਰ",
+  "ਸ੍ਰੀ",
+  "ਪ੍ਰਸਾਦ",
+  "ਕ੍ਰਿਪਾ",
+  "ਤ੍ਰਿਵੇਣੀ",
+  "ਕੀ",
+  "ਕੇ",
+  "ਕੌਣ",
+  "ਸਕੂਲ",
+  "ਗਿਆਨ",
+  "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ।",
+  "ਮੈਂ ਚਾਹ ਪੀਂਦਾ ਹਾਂ।",
+  "ਦੁੱਧ",
+  "ਪੁੱਤਰ",
+  "੦੧੨੩੪੫੬੭੮੯",
+  "ਮੇਰਾ phone ਘਰ ਰਹਿ ਗਿਆ।",
+  "Office ਵਿੱਚ meeting 4 ਵਜੇ ਹੈ।",
+  "ਕ੍ਰਿਕਟ ਮੈਚ",
+  "Delhi morning",
+  "Vijay"
+ ],
+ "samples": [
+  "ਸਵੇਰੇ metro ਵਿੱਚ ਅੱਜ ਫਿਰ ਬਹੁਤ ਭੀੜ ਸੀ, ਅਤੇ ਮੈਂ ਦਰਵਾਜ਼ੇ ਕੋਲ ਖੜ੍ਹਾ phone ਉੱਤੇ news ਪੜ੍ਹ ਰਿਹਾ ਸੀ. 1 station ਪਹਿਲਾਂ ਹੀ ਉਤਰਨਾ ਪਿਆ, ਕਿਉਂਕਿ auto ਵਾਲੇ ਭਾਈ ਨੇ ਕਿਹਾ ਕਿ flyover ਹੇਠਾਂ ਪੂਰਾ traffic jam ਹੈ. Office ਪਹੁੰਚਦੇ ਪਹੁੰਚਦੇ 9:30 ਵੱਜ ਗਏ, ਅਤੇ boss ਨੇ ਬੱਸ ਇੰਨਾ ਕਿਹਾ — ਕੱਲ੍ਹ ਤੋਂ ਥੋੜ੍ਹਾ ਜਲਦੀ ਨਿਕਲਿਆ ਕਰੋ. ਚਾਹ ਦੀ ਟਪਰੀ ਕੋਲ ਖੜ੍ਹ ਕੇ ਮੈਂ ਸੋਚਿਆ, ਇਸ ਸ਼ਹਿਰ ਵਿੱਚ time ਕਦੇ ਕਿਸੇ ਦੀ wait ਨਹੀਂ ਕਰਦਾ.",
+  "ਕੱਲ੍ਹ ਰਾਤ ਦਾ match ਕੀ ਸੀ! ਆਖਰੀ over ਵਿੱਚ 12 run ਚਾਹੀਦੇ ਸਨ ਅਤੇ stadium ਵਿੱਚ ਸਾਰੇ ਲੋਕ ਖੜ੍ਹੇ ਹੋ ਗਏ ਸਨ. Bowler ਨੇ ਪਹਿਲੀ ball ਉੱਤੇ yorker ਮਾਰੀ, ਦੂਜੀ ball ਉੱਤੇ 6 ਪਿਆ, ਅਤੇ ਫਿਰ ਤਾਂ commentator ਵੀ ਚੀਕਣ ਲੱਗਾ. ਸਾਡੇ mohalla ਵਿੱਚ ਪਟਾਖੇ ਫੁੱਟੇ, ਜਿਵੇਂ Diwali ਫਿਰ ਆ ਗਈ ਹੋਵੇ. Cricket ਇਸ ਦੇਸ਼ ਵਿੱਚ ਸਿਰਫ਼ ਖੇਡ ਨਹੀਂ, ਇਹ ਇੱਕ ਤਿਉਹਾਰ ਹੈ ਜੋ ਸਾਲ ਵਿੱਚ ਕਈ ਵਾਰ ਆਉਂਦਾ ਹੈ.",
+  "ਅੱਜ lunch ਵਿੱਚ canteen ਦਾ ਖਾਣਾ ਇੰਨਾ ਮਾੜਾ ਸੀ ਕਿ ਅਸੀਂ ਸਾਰੇ ਹੇਠਾਂ ਵਾਲੇ ਢਾਬੇ ਉੱਤੇ ਚਲੇ ਗਏ. ਉੱਥੋਂ ਦੀ dal makhani ਅਤੇ ਗਰਮ-ਗਰਮ ਰੋਟੀਆਂ ਖਾ ਕੇ mood ਹੀ fresh ਹੋ ਗਿਆ. ਵਾਪਸ ਆ ਕੇ manager ਨੇ ਕਿਹਾ ਕਿ client ਦੀ meeting 4 ਵਜੇ ਹੈ ਅਤੇ presentation ਅਜੇ ਤੱਕ ready ਨਹੀਂ ਹੈ. ਫਿਰ ਕੀ ਸੀ — coffee ਦੇ 3 cup, 2 ਘੰਟਿਆਂ ਦੀ ਮਿਹਨਤ, ਅਤੇ slide deck ਤਿਆਰ. ਸ਼ਾਮ ਨੂੰ ਘਰ ਮੁੜਦੇ ਹੋਏ ਮੈਂ ਮਾਂ ਨੂੰ phone ਕੀਤਾ; ਉਨ੍ਹਾਂ ਨੇ ਬੱਸ ਇੰਨਾ ਪੁੱਛਿਆ, ਖਾਣਾ ਠੀਕ ਨਾਲ ਖਾਧਾ ਜਾਂ ਨਹੀਂ."
+ ],
+ "audit_rows": [
+  [
+   "ਅ ਆ ਇ ਈ ਉ ਊ ਏ ਐ ਓ ਔ",
+   "ਕ ਖ ਗ ਘ ਙ ਚ ਛ ਜ ਝ ਞ",
+   "ਟ ਠ ਡ ਢ ਣ ਤ ਥ ਦ ਧ ਨ"
+  ],
+  [
+   "ਪ ਫ ਬ ਭ ਮ ਯ ਰ ਲ ਵ ਸ",
+   "ਹ ੜ ਲ਼ ਖ਼ ਗ਼ ਜ਼ ਫ਼ ਸ਼",
+   "੦ ੧ ੨ ੩ ੪ ੫ ੬ ੭ ੮ ੯"
+  ],
+  [
+   "ਕਾ ਕਿ ਕੀ ਕੁ ਕੂ ਕੇ ਕੈ ਕੋ ਕੌ",
+   "ਕਂ ਕਃ ਅਂ ਅਃ",
+   "ਪ੍ਰ ਕ੍ਰ ਤ੍ਰ ਗ੍ਰ ਦ੍ਰ ਸ੍ਰ ਸ੍ਵ ਨ੍ਹ"
+  ]
+ ]
+}
