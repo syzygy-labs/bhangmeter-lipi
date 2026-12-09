@@ -1,0 +1,85 @@
+{
+ "band": [
+  551,
+  622
+ ],
+ "ij_dot_air": 32,
+ "ij_mode": "online",
+ "ij_stem_gap": 49,
+ "latin_src": "/home/hatch/workspace/bhangmeter-font/baseline-v0/refs/NotoSans-Regular.ttf",
+ "notes": {
+  "linked": "Bhangmeter B Linked 0.0-experimental: Bhangmeter B Quarter plus one perpendicular connector (18 units, the line's own thickness) from the topline down to the highest point of every Latin letter whose body stays below the line — rightmost point on ties. Derived from Noto Sans Bengali and Noto Sans (Copyright The Noto Project Authors) under the SIL Open Font License 1.1. Experimental.",
+  "quarter": "Bhangmeter B Quarter 0.0-experimental: Noto Sans Bengali headline thinned to a quarter (71 -> 18 units; band 551-622 -> 551-569, bottom edge fixed at 551 where the stems connect), the same 18-unit line added across the Latin letters (Noto Sans; digits carry no bar), and the Latin i/j dots landed on the line (the current Noto-line treatment). Derived from Noto Sans Bengali and Noto Sans (Copyright The Noto Project Authors) under the SIL Open Font License 1.1. Experimental.",
+  "stock": "Bhangmeter B Stock 0.0-experimental: stock pairing — Noto Sans Bengali untouched + Latin glyphs from Noto Sans merged glyph-by-glyph into one file; no headline bar added. Derived from Noto Sans Bengali and Noto Sans (Copyright The Noto Project Authors) under the SIL Open Font License 1.1. Experimental.",
+  "unlined": "Bhangmeter B Unlined 0.0-experimental: Noto Sans Bengali with the headline band y 551-622 deliberately removed glyph by glyph; Latin (Noto Sans, merged) untouched. Derived from Noto Sans Bengali and Noto Sans (Copyright The Noto Project Authors) under the SIL Open Font License 1.1. Experimental."
+ },
+ "prefix": "B",
+ "quarter_thickness": 18,
+ "script_block": [
+  2432,
+  2559
+ ],
+ "script_digit_cps": [
+  2534,
+  2535,
+  2536,
+  2537,
+  2538,
+  2539,
+  2540,
+  2541,
+  2542,
+  2543
+ ],
+ "script_name": "Bengali",
+ "script_src": "/home/hatch/workspace/bhangmeter-font/bengali-variants/refs/NotoSansBengali-Regular.ttf",
+ "shaping_strings": [
+  "বাংলা",
+  "কলকাতা",
+  "ক্ষমা",
+  "জ্ঞান",
+  "ত্রিভুজ",
+  "কী",
+  "কে",
+  "কৌশল",
+  "স্কুল",
+  "স্ত্রী",
+  "অন্তর",
+  "সন্দেশ",
+  "উৎসব",
+  "প্রথম",
+  "বৃষ্টি",
+  "ডাক্তার",
+  "আমি ভাত খাই।",
+  "০১২৩৪৫৬৭৮৯",
+  "আমার phone এর battery 12 percent.",
+  "Office যাচ্ছি, meeting 4 টায়.",
+  "ক্রিকেট খেলা",
+  "বিশ্ববিদ্যালয়",
+  "কংগ্রেস",
+  "Delhi morning",
+  "Vijay"
+ ],
+ "samples": [
+  "সকালে metro তে আজ আবার খুব ভিড় ছিল, আর আমি দরজার পাশে দাঁড়িয়ে phone এ news পড়ছিলাম. 1 station আগেই নামতে হলো, কারণ auto চালক বললেন flyover এর নিচে পুরো traffic jam. Office পৌঁছতে পৌঁছতে 9:30 বেজে গেল, আর boss শুধু বললেন — কাল থেকে একটু সকাল সকাল বেরোবে. চায়ের দোকানে দাঁড়িয়ে ভাবলাম, এই শহরে time কখনো কারো জন্য wait করে না.",
+  "কাল রাতের match টা কী ছিল! শেষ over এ 12 run দরকার ছিল, আর stadium এর সবাই দাঁড়িয়ে গিয়েছিল. Bowler প্রথম ball এই yorker দিল, দ্বিতীয় ball এ 6 পড়ল, তারপর commentator ও চিৎকার করতে লাগল. আমাদের পাড়ায় বাজি ফুটল, যেন Diwali আবার ফিরে এসেছে. Cricket এই দেশে শুধু খেলা নয়, এটা একটা উৎসব যা বছরে বারবার আসে.",
+  "আজ lunch এ canteen এর খাবার এত খারাপ ছিল যে আমরা সবাই নিচের ধাবায় চলে গেলাম. ওখানকার dal makhani আর গরম গরম রুটি খেয়ে mood টাই fresh হয়ে গেল. ফিরে এসে manager বললেন client এর meeting 4 টের সময়, আর presentation এখনো ready নয়. তারপর আর কী — coffee র 3 cup, 2 ঘণ্টার খাটুনি, আর slide deck তৈরি. সন্ধ্যায় বাড়ি ফেরার পথে মাকে phone করলাম; তিনি শুধু জিজ্ঞেস করলেন, ঠিকমতো খেয়েছ কিনা."
+ ],
+ "audit_rows": [
+  [
+   "অ আ ই ঈ উ ঊ ঋ এ ঐ ও ঔ",
+   "ক খ গ ঘ ঙ চ ছ জ ঝ ঞ",
+   "ট ঠ ড ঢ ণ ত থ দ ধ ন"
+  ],
+  [
+   "প ফ ব ভ ম য র ল শ ষ",
+   "স হ ড় ঢ় য় ক্ষ জ্ঞ ত্র",
+   "০ ১ ২ ৩ ৪ ৫ ৬ ৭ ৮ ৯"
+  ],
+  [
+   "কা কি কী কু কূ কৃ কে কৈ কো কৌ",
+   "কং কঃ অং অঃ অঁ",
+   "ক্ত ষ্ট ণ্ড ন্ত স্ত স্ক ন্দ র্ক"
+  ]
+ ]
+}
