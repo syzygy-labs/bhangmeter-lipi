@@ -1,0 +1,6 @@
+*.ttf
+*.woff
+*.woff2
+*.otf
+__pycache__/
+.venv/
