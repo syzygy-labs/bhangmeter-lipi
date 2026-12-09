@@ -1,0 +1,11 @@
+script,font,upm,median_ymax_per1000,min_ymax_per1000,max_ymax_per1000
+Tamil,NotoSansTamil-Regular.ttf,1000,554,554,600
+Telugu,NotoSansTelugu-Regular.ttf,1000,725,500,725
+Kannada,NotoSansKannada-Regular.ttf,1000,790,565,790
+Malayalam,NotoSansMalayalam-Regular.ttf,1000,566,554,566
+Gujarati,NotoSansGujarati-Regular.ttf,1000,603,603,603
+Oriya,NotoSansOriya-Regular.ttf,1000,666,666,666
+Bengali,NotoSansBengali-Regular.ttf,1000,622,622,688
+Gurmukhi,NotoSansGurmukhi-Regular.ttf,1000,622,622,622
+Latin (reference),NotoSans-Regular.ttf,1000,capH=714 x=536 asc_h=760,,
+Devanagari (reference),NotoSansDevanagari-Regular.ttf,1000,headline band 551-622,,
