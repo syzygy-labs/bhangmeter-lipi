@@ -9,6 +9,10 @@ Built font files are published **only** on the Lipi page: **https://bhangmeter.v
 
 This repository deliberately carries no font binaries. It holds the build scripts, the measurements and the design documents — the means to continue the work.
 
+## How Bhangmeter differs from Ekta
+
+The flagship is a measured treatment of Ek Type's Mukta. The full record — band geometry, the Latin bar, the i/j treatment, what was deliberately not changed — is kept as a diff log: [docs/diff-from-ekta.md](docs/diff-from-ekta.md).
+
 ## Open invitations
 
 The topline family is covered: Devanagari (Hindi, Marathi), Bengali and Gurmukhi (Punjabi) have builds on the site. These languages are **not started**, and they are open invitations:
